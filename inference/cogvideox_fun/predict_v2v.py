@@ -219,7 +219,7 @@ def run_inference(config, pipeline, vae, generator, input_video_name, keep_fg_id
             width       = sample_size[1],
             generator   = generator,
             guidance_scale = config.video_model.guidance_scale,
-            num_inference_steps = 30,
+            num_inference_steps = config.video_model.num_inference_steps,
             video       = input_video,
             mask_video  = input_video_mask,
             strength    = config.video_model.denoise_strength,
